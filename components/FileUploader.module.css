@@ -1,0 +1,196 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dropzone {
+  border: 1.5px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: 36px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: var(--bg-elevated);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.dropzone:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.dragging {
+  border-color: var(--accent) !important;
+  background: var(--accent-soft) !important;
+}
+
+.hasFile {
+  cursor: default;
+  padding: 20px 24px;
+  flex-direction: row;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.hiddenInput { display: none; }
+
+.uploadIcon {
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.uploadTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.uploadSub {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.uploadFormats {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.fileIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.fileMeta { flex: 1; min-width: 0; }
+
+.fileName {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fileSize { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+.removeBtn {
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  transition: all 0.15s;
+  border: 1px solid transparent;
+}
+
+.removeBtn:hover {
+  color: var(--red);
+  background: var(--red-soft);
+  border-color: rgba(239,68,68,0.25);
+}
+
+.transcribeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  transition: all 0.15s;
+}
+
+.transcribeBtn:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.transcribeBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.progressWrapper { display: flex; flex-direction: column; gap: 8px; }
+
+.progressBar {
+  height: 6px;
+  background: var(--bg-elevated);
+  border-radius: 99px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 99px;
+  transition: width 0.3s ease;
+}
+
+.progressRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progressText { font-size: 12px; color: var(--text-secondary); }
+
+.cancelBtn {
+  font-size: 12px;
+  color: var(--text-muted);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  transition: all 0.15s;
+}
+
+.cancelBtn:hover { color: var(--red); border-color: var(--red); }
+
+.successMsg {
+  font-size: 13px;
+  color: var(--green);
+  padding: 10px 14px;
+  background: var(--green-soft);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(34,197,94,0.2);
+}
+
+.errorMsg {
+  font-size: 13px;
+  color: var(--red);
+  padding: 10px 14px;
+  background: var(--red-soft);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(239,68,68,0.2);
+}
+
+.note {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  padding: 10px 14px;
+  background: var(--bg-card);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.note strong { color: var(--text-secondary); }
